@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+  body {
+    @apply bg-background text-white antialiased;
+  }
+}
+
+@layer components {
+  /* Reusable glassmorphism panel used across the app */
+  .glass-panel {
+    @apply bg-surface border border-border backdrop-blur-xl rounded-2xl;
+  }
+}
